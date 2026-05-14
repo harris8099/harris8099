@@ -1,6 +1,7 @@
 # 💫 About Me:
 Curious and driven ECE student who enjoys turning ideas into real hardware. From designing PCBs for drones to building robotics projects, I like working at the intersection of software and electronics. Always exploring new technologies and improving my problem-solving skills through hands-on projects.
 
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=harris8099&label=Profile%20views&color=0e75b6&style=flat" alt="harris8099" /> </p>
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://in.linkedin.com/in/harshil-suthar-942307249) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:harris8099@gmail.com) 
